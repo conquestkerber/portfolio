@@ -1,0 +1,14 @@
+branch_name=$(git symbolic-ref --short HEAD)
+
+# Allowed: main, or <type>/<description>, or <type>/PF-XXX[-description]
+if [ "$branch_name" != "main" ] && \
+   ! echo "$branch_name" | grep -qE '^(feat|fix|docs|style|refactor|perf|test|build|ci|chore|revert)/(PF-[0-9]{3}(-[a-z0-9-]+)?|[a-z0-9-]+)$'; then
+    echo ""
+    echo "❌ Invalid branch name: $branch_name"
+    echo "   Use <type>/PF-XXX[-description] or <type>/<description>"
+    echo "   e.g. feat/PF-015-file-explorer, chore/update-dependencies"
+    echo ""
+    exit 1
+fi
+
+npm run typecheck
