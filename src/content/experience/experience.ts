@@ -7,7 +7,7 @@ export const experience: Experience[] = [
         id: "tyllo",
         company: "Tyllo",
         role: "Mobile Developer",
-        period: { start: "2023-07", end: null },
+        period: { start: "2023-08", end: null },
         industry: "Digital media",
         summary:
             "Developing white-label mobile apps for leading Balkan media brands (N1, Nova, SportKlub, Forbes Adria) on iOS, Android and Huawei, for phone and tablet, used by millions of readers.",
@@ -82,7 +82,7 @@ export const experience: Experience[] = [
         company: "ART OF DEV",
         role: "Frontend Developer",
         employment: "Intern",
-        period: { start: "2022-09", end: "2023-06" },
+        period: { start: "2023-02", end: "2023-07" },
         industry: "Software development",
         summary:
             "Worked on a web-based historical data archiving platform for a Serbian scientific institute, focused on organizing, managing and accessing historical research data.",

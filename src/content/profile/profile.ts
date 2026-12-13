@@ -27,8 +27,8 @@ export const aboutSections: AboutSection[] = [
         id: "background",
         title: "Professional background",
         paragraphs: [
-            "I started as a frontend intern at ART OF DEV (Sep 2022 – Jun 2023), working on a historical data archiving platform for a Serbian scientific institute, with two frontend implementations in Vanilla JavaScript and React.",
-            "Since July 2023 I have been a Mobile Developer at Tyllo. From September 2023 to June 2024 I also worked part-time as a Frontend Developer at TenFore, a licensed payment and e-money institution in Belgrade.",
+            "I started as a frontend intern at ART OF DEV (Feb 2023 – Jul 2023), working on a historical data archiving platform for a Serbian scientific institute, with two frontend implementations in Vanilla JavaScript and React.",
+            "Since August 2023 I have been a Mobile Developer at Tyllo. From September 2023 to June 2024 I also worked part-time as a Frontend Developer at TenFore, a licensed payment and e-money institution in Belgrade.",
         ],
     },
     {

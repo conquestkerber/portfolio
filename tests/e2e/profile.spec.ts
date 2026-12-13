@@ -14,7 +14,7 @@ test.describe("professional profile", () => {
         await page.goto("/experience");
         await page.getByRole("link", { name: "Mobile Developer at Tyllo" }).click();
         await expect(page.getByRole("heading", { level: 1, name: "Tyllo — Mobile Developer" })).toBeVisible();
-        await expect(page.getByRole("main").getByText("Jul 2023 – Present")).toBeVisible();
+        await expect(page.getByRole("main").getByText("Aug 2023 – Present")).toBeVisible();
         await page.getByRole("link", { name: "TenFore (Sep 2023 – Jun 2024)" }).click();
         await expect(page).toHaveURL(/\/experience\/tenfore$/);
     });

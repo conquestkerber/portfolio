@@ -55,7 +55,7 @@ describe("experience", () => {
     it("shows a detail page with highlights, store links and related projects", async () => {
         const { user, router } = renderApp("/experience/tyllo");
         expect(await screen.findByRole("heading", { level: 1, name: "Tyllo — Mobile Developer" })).toBeInTheDocument();
-        expect(within(screen.getByRole("main")).getByText(/Jul 2023 – Present/)).toBeInTheDocument();
+        expect(within(screen.getByRole("main")).getByText(/Aug 2023 – Present/)).toBeInTheDocument();
         expect(screen.getByRole("region", { name: "Cumulus (N1, Nova, SportKlub)" })).toHaveTextContent(
             "five branded news and sports apps"
         );

@@ -55,9 +55,9 @@ describe("content integrity", () => {
 
     it("keeps periods from the CV", () => {
         expect(experience.map((e) => [e.id, e.role, e.period.start, e.period.end])).toEqual([
-            ["tyllo", "Mobile Developer", "2023-07", null],
+            ["tyllo", "Mobile Developer", "2023-08", null],
             ["tenfore", "Frontend Developer", "2023-09", "2024-06"],
-            ["art-of-dev", "Frontend Developer", "2022-09", "2023-06"],
+            ["art-of-dev", "Frontend Developer", "2023-02", "2023-07"],
         ]);
     });
 
